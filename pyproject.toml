@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "wuxing-mcp"
+version = "0.1.0"
+description = "八字四柱排盘 MCP server（纯标准库核心，可选 mcp 依赖）"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+mcp = ["mcp>=1.0"]
+
+[project.scripts]
+wuxing-mcp = "wuxing_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
